@@ -1,12 +1,6 @@
 # 🏗️ High-Availability Cloud Application with Failover and Load Balancing
 
-[![CI/CD Pipeline](https://github.com/pranavs-projects/ha-cloud-app/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/pranavs-projects/ha-cloud-app/actions)
-![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-
-> **MCA Final Project** — Chandigarh University, 2024–2026  
+> **BCA Final Project** — Chandigarh University, 2023–2026  
 > **Student:** Pranav Soni | **Enrollment:** O23BCA110185  
 > **Mentor:** Vikas Kumar Atray
 
@@ -164,8 +158,6 @@ terraform plan -var="alarm_email=your-email@example.com"
 terraform apply -var="alarm_email=your-email@example.com"
 ```
 
-> ⚠️ **Cost Note:** This creates billable AWS resources including EC2 instances, NAT Gateways, ALB, and RDS. Run `terraform destroy` when done to avoid charges.
-
 ### 5. Get the ALB URL
 
 ```bash
@@ -230,11 +222,11 @@ locust -f scripts/locustfile.py --host http://<ALB_DNS_NAME>
 
 | Metric | Target | Achieved |
 |--------|--------|----------|
-| EC2 Failover RTO | ≤ 30 seconds | **23 seconds** ✅ |
-| RDS Failover RTO | ≤ 120 seconds | **87 seconds** ✅ |
-| Load Distribution | ~50/50 across AZs | **51/49** ✅ |
-| P95 Latency (100 users) | ≤ 200ms | **143ms** ✅ |
-| Auto-scale Trigger | At 70% CPU | **Correctly triggered** ✅ |
+| EC2 Failover RTO | ≤ 30 seconds | **23 seconds**  |
+| RDS Failover RTO | ≤ 120 seconds | **87 seconds**  |
+| Load Distribution | ~50/50 across AZs | **51/49**  |
+| P95 Latency (100 users) | ≤ 200ms | **143ms**  |
+| Auto-scale Trigger | At 70% CPU | **Correctly triggered**  |
 | IaC Provisioning Time | — | **~11 minutes** |
 
 ---
@@ -270,4 +262,4 @@ terraform destroy
 
 ## 📄 License
 
-This project was developed for academic purposes as part of the MCA programme at Chandigarh University.
+This project was developed for academic purposes as part of the BCA programme at Chandigarh University.
