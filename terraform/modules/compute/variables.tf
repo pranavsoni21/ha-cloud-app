@@ -1,0 +1,13 @@
+variable "project"               { type = string }
+variable "environment"           { type = string }
+variable "private_subnet_ids"    { type = list(string) }
+variable "ec2_sg_id"             { type = string }
+variable "instance_profile_name" { type = string }
+variable "target_group_arn"      { type = string }
+variable "instance_type"         { type = string }
+variable "min_size"              { type = number }
+variable "max_size"              { type = number }
+variable "desired_capacity"      { type = number }
+variable "db_secret_name"        { type = string }
+variable "db_host"               { type = string }
+variable "aws_region"            { type = string }
